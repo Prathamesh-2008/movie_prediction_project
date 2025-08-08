@@ -1,0 +1,11 @@
+title,trailer_views,social_mentions,user_rating,review_score
+Sky Clash,800000,25000,7.9,8.2
+Ocean Whisper,1200000,38000,8.5,9.0
+Iron Warrior,500000,15000,6.9,7.1
+Dream Rise,200000,5000,5.8,5.5
+Silent Path,950000,31000,8.1,8.6
+Shadow Beats,400000,9000,6.5,6.7
+Galaxy Drift,1800000,60000,9.0,9.3
+Twilight Storm,300000,7000,6.2,6.0
+Hero Quest,1100000,42000,8.3,8.9
+Venom Blaze,100000,3000,4.9,4.8
